@@ -23,7 +23,7 @@ public sealed class Installer
     private void Recover()
     {
         string path=Path.Combine(Data,"journal.json");if(!File.Exists(path))return;var journal=Json.Read<Journal>(path);
-        foreach(var undo in journal.Files.Reverse())
+        foreach(var undo in Enumerable.Reverse(journal.Files))
         {
             string target=Packages.SafePath(Game,undo.Path);
             if(undo.Existed){string source=Packages.SafePath(Data,undo.Backup);Directory.CreateDirectory(Path.GetDirectoryName(target)!);File.Copy(source,target,true);}else if(File.Exists(target))File.Delete(target);
@@ -157,3 +157,4 @@ public sealed class Installer
     public void Repair(string id){var p=State().Packages[id];if(!p.Enabled)throw new InvalidOperationException("Enable the package first");Install(Packages.SafePath(Data,"cache/"+p.CacheKey+".zip"),true);}
     public string[] Duplicates()=>Directory.Exists(Path.Combine(Game,"BepInEx/plugins"))?Directory.EnumerateFiles(Path.Combine(Game,"BepInEx/plugins"),"*.dll",SearchOption.AllDirectories).GroupBy(Path.GetFileName,StringComparer.OrdinalIgnoreCase).Where(g=>g.Count()>1).Select(g=>g.Key+": "+string.Join(", ",g)).ToArray():[];
 }
+
