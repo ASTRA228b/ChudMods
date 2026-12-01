@@ -1,0 +1,47 @@
+name: Quarantine scanning
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '*/30 * * * *'
+permissions:
+  contents: read
+concurrency:
+  group: quarantine-scanning
+  cancel-in-progress: false
+jobs:
+  scan:
+    if: vars.CHUDMODS_SCANNER_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      CHUDMODS_API: ${{ vars.CHUDMODS_API }}
+      CHUDMODS_SCAN_TOKEN: ${{ secrets.CHUDMODS_SCAN_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '9.0.x'
+      - name: Validate worker configuration and check queue
+        id: queue
+        shell: python
+        run: |
+          import os,json,urllib.request
+          origin=os.environ.get('CHUDMODS_API','')
+          token=os.environ.get('CHUDMODS_SCAN_TOKEN','')
+          if not origin.startswith('https://') or len(token)<32: raise SystemExit('Configure API variable and scan-token secret')
+          request=urllib.request.Request(origin+'/api/chudmods/scan',headers={'Authorization':'Bearer '+token})
+          with urllib.request.urlopen(request,timeout=30) as r: pending=bool(json.load(r)['jobs'])
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:f.write('pending='+str(pending).lower()+'\n')
+      - name: Build static inspector
+        if: steps.queue.outputs.pending == 'true'
+        run: dotnet build src/ChudMods.Scanner -c Release
+      - name: Install malware engine
+        if: steps.queue.outputs.pending == 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y clamav
+          sudo systemctl stop clamav-freshclam || true
+          sudo freshclam
+      - name: Inspect pending files without loading assemblies
+        if: steps.queue.outputs.pending == 'true'
+        run: python tools/scan-worker.py

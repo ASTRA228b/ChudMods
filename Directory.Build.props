@@ -1,0 +1,1 @@
+<Project><PropertyGroup><TargetFramework>net9.0</TargetFramework><LangVersion>latest</LangVersion><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><TreatWarningsAsErrors>true</TreatWarningsAsErrors><Version>0.0.1-alpha.1</Version></PropertyGroup></Project>

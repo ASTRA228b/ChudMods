@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><TargetFramework>net9.0-windows</TargetFramework><UseWPF>true</UseWPF><OutputType>WinExe</OutputType><AssemblyName>ChudMods</AssemblyName><ApplicationIcon>../../Assets/chudgpt.ico</ApplicationIcon></PropertyGroup>
+  <ItemGroup><ProjectReference Include="../ChudMods.Core/ChudMods.Core.csproj"/><Resource Include="../../Assets/chudgpt.ico" Link="Assets/chudgpt.ico"/><Resource Include="../../Assets/chudgpt-logo.png" Link="Assets/chudgpt-logo.png"/><Content Include="../../catalog/official.json" Link="catalog.json" CopyToOutputDirectory="PreserveNewest"/></ItemGroup>
+</Project>

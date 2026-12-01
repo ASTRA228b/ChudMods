@@ -1,0 +1,510 @@
+{
+  "syncedAt": "2026-12-01T03:23:04.7443946Z",
+  "mods": [
+    {
+      "description": "A Mod With Almost All My UIS In One Place",
+      "icon": "/chudgpt-logo.png",
+      "repository": "https://github.com/ASTRA228b/Experimental",
+      "summary": "A Mod With Almost All My UIS In One Place",
+      "license": "Not declared",
+      "category": "private-room-gameplay",
+      "releases": [
+        {
+          "size": 335360,
+          "version": "0.1.3",
+          "changelog": "**Experimental** *Created By Astra*\r\n\r\n**Version:** 0.1.3\r\n\r\n**What is Experimental?**\r\nExperimental is a collection of my custom Gorilla Tag mods, tools, and UIs bundled into one mod. It allows you to access multiple mods from a single menu while keeping everything organized and easy to use.\r\n\r\n**UI's**\r\nAstra's PullMod V2\r\nAstra's PullMod Hub (APMH)\r\nAstra's PSA Mod\r\nAstra's Velmax Mod\r\nAstra's WallWalk V2\r\nAPred's UI\r\nGorilla Time V2\r\nATurnMod\r\nAPitGeoMod\r\nGSoundBoard\r\nAModMenu\r\nAParticleSystems\r\nCamUtils (Semi working)\r\nRoom Joiner Utility\r\n\r\n**Controls**\r\nE = Open / Close Experimental Menu\r\nUse the toggle buttons to open and close individual UIs.\r\nSettings can be saved and loaded from the main menu.\r\n\r\n**Added/Updated/Fixed**\r\nRemoved Astra's PullMod V1 as a standalone UI.\r\nAdded Astra's PullMod V2.\r\nAdded Astra's PullMod Hub (APMH).\r\nUpdated the pull mod systems and input handling.\r\nUpdated Experimental's preset system to save and load PullMod V2 and APMH settings.\r\nPullMod V2 and AMPH cannot run at the same time to prevent both systems from affecting movement together.\r\nImproved organization for pull mod systems inside Experimental.\r\n\r\n**Notes**\r\nAstra's PullMod V1 is still available as a method inside APMH.\r\n\r\nExperimental is still actively being developed. More UIs, utilities, customization options, pull methods, and features will be added in future updates.\r\n\r\n**Warning**\r\nExperimental creates, reads, and writes files for settings, presets, and other features.\r\n\r\n**Photo**\r\n<img width=\"563\" height=\"265\" alt=\"image\" src=\"https://github.com/user-attachments/assets/07896de3-f347-4a88-bde7-c28f39781e10\" />",
+          "sha256": "496c22e65258b007f735a478f5f2d03a1c62d4635f3842e836a67c2524d91202",
+          "gameVersions": [],
+          "upstreamTag": "0.1.3",
+          "dependencies": [
+            {
+              "range": ">=5.4.23",
+              "id": "bepinex.bepinex5"
+            }
+          ],
+          "url": "https://github.com/ASTRA228b/Experimental/releases/download/0.1.3/Experimental.dll",
+          "status": "official",
+          "id": "392501052",
+          "upstreamDownloads": 102,
+          "channel": "stable",
+          "publishedAt": "2026-09-20T16:47:44Z"
+        },
+        {
+          "size": 321024,
+          "version": "0.1.2",
+          "changelog": "**Experimental** *Created By Astra*\r\n\r\n**Version:** 0.1.2\r\n\r\n**What is Experimental?**\r\nExperimental is a collection of my custom Gorilla Tag mods, tools, and UIs bundled into one mod. It allows you to access multiple mods from a single menu while keeping everything organized and easy to use.\r\n\r\n**UI's**\r\nAstra's PullMod V1\r\nAstra's PSA Mod\r\nAstra's Velmax Mod\r\nAstra's WallWalk V2\r\nAPred's UI\r\nGorilla Time V2\r\nATurnMod\r\nAPitGeoMod\r\nGSoundBoard\r\nAModMenu\r\nAParticleSystems\r\nCamUtils (Semi working)\r\nRoom Joiner Utility\r\n\r\n**Controls**\r\nE = Open / Close Experimental Menu\r\nUse the toggle buttons to open and close individual UIs\r\nSettings can be saved and loaded from the main menu\r\n\r\n**Added/Updated/Fixed** \r\nMade the Startup sound have a toggle!\r\nFixed file making.\r\n\r\n**Notes**\r\nExperimental is still actively being developed. More UIs, utilities, customization options, and features will be added in future updates.\r\n\r\n**Warning**\r\nExperimental creates files and read and writes files.\r\n\r\n**Photo**\r\n<img width=\"568\" height=\"263\" alt=\"Screenshot 2026-06-18 170220\" src=\"https://github.com/user-attachments/assets/6e91914b-95ca-4e7d-807c-3a49f295e60d\" />\r\n",
+          "sha256": "c770020eb5b1aa2391e0020b218ea4045528f609df581a080287611cc7cae258",
+          "gameVersions": [],
+          "upstreamTag": "0.1.2",
+          "dependencies": [
+            {
+              "range": ">=5.4.23",
+              "id": "bepinex.bepinex5"
+            }
+          ],
+          "url": "https://github.com/ASTRA228b/Experimental/releases/download/0.1.2/Experimental.dll",
+          "status": "official",
+          "id": "383643403",
+          "upstreamDownloads": 53,
+          "channel": "stable",
+          "publishedAt": "2026-09-06T16:12:34Z"
+        }
+      ],
+      "name": "Experimental",
+      "author": "ASTRA228b",
+      "compatibility": "Not independently tested against the current game update",
+      "slug": "experimental",
+      "id": "chudai.experimental",
+      "official": true,
+      "tags": [
+        "PCVR",
+        "BepInEx5"
+      ]
+    },
+    {
+      "description": "ChudOS is a Gorilla Tag PCVR mod menu made by Astra. Open with Y in VR or H on PC.",
+      "icon": "/chudgpt-logo.png",
+      "repository": "https://github.com/ASTRA228b/ChudOS",
+      "summary": "ChudOS is a Gorilla Tag PCVR mod menu made by Astra. Open with Y in VR or H on PC.",
+      "license": "GPL-3.0",
+      "category": "private-room-gameplay",
+      "releases": [
+        {
+          "size": 2696704,
+          "version": "0.1.7-beta.7",
+          "changelog": "## ChudOS 0.1.7 Beta.7\n\n**Still a beta, not the final 0.1.7 release. Things can be buggy, so send any problems you find.**\n\n- Added **Settings > Input > HTC Wand Mode**, saved automatically.\n- In Wand Mode, the left face button opens ChudOS and the right face button opens ChudPad, even when the Wand maps primary and secondary to the same button.\n- Enabling Wand Mode in either updated companion coordinates both while loaded. Each mod retains its own saved switch; turn both off to return to normal controls.\n- Button release is required after mode changes and controller connection events to avoid unexpected opening.\n- Reduced repeated shared-state lookups and unnecessary cursor writes.\n- Added profiler markers for menu input, desktop layout and menu rebuilding. In-game performance improvement has not been measured; the previously reported timing is not confirmed resolved.\n\n**Desktop:** H. **Normal VR:** Y. Desktop side-by-side placement remains supported.\n\nUse [ChudPad 0.0.2 Beta.1](https://github.com/ASTRA228b/ChudPad/releases/tag/v0.0.2-beta.1) for the updated companion controls. ChudPad is optional.\n\nReplace ChudOS.dll in BepInEx/plugins, remove duplicate copies and restart Gorilla Tag. Requires BepInEx 5 and the PC game. Physical HTC Wand behavior still needs in-game testing. Discord Rich Presence can cause FPS instability. Usage reporting preserves saved preferences; new public configurations start enabled with a startup notice and an off setting.\n\n**React if you used this!**",
+          "sha256": "148cb6bf76d41e62217601425669d8736c4fb4f9a8e4ecc00797672b40193d48",
+          "gameVersions": [],
+          "upstreamTag": "v0.1.7-beta.7",
+          "dependencies": [
+            {
+              "range": ">=5.4.23",
+              "id": "bepinex.bepinex5"
+            }
+          ],
+          "url": "https://github.com/ASTRA228b/ChudOS/releases/download/v0.1.7-beta.7/ChudOS.dll",
+          "status": "official",
+          "id": "464183670",
+          "upstreamDownloads": 3,
+          "channel": "beta",
+          "publishedAt": "2026-12-01T02:07:18Z"
+        },
+        {
+          "size": 2693632,
+          "version": "0.1.7-beta.6",
+          "changelog": "## ChudOS 0.1.7 Beta.6\n\n**ChudOS is still in beta. Things can be buggy, so send any issues you find. This is not the final 0.1.7 release.**\n\n- Updated desktop layout for ChudPad: ChudOS fits on the left and ChudPad on the right, including its icon dock.\n- Closing either menu restores the other's standalone placement.\n- Layout also accounts for ChudOS's search keyboard.\n- Existing mods and settings remain available.\n\n### Controls\n**ChudOS:** Y in VR, H on desktop.\n**ChudPad:** X for the left hand, A for the right hand, O on desktop.\n\nInstall both this ChudOS build and [ChudPad 0.0.1 Final](https://github.com/ASTRA228b/ChudPad/releases/tag/v0.0.1) for the paired desktop layout. ChudPad is optional; ChudOS still works on its own.\n\n### Install\nReplace ChudOS.dll in BepInEx/plugins, keep one installed copy and restart Gorilla Tag. Requires BepInEx 5 and the PC game.\n\nThe new placement/input behavior still needs in-game verification. Discord Rich Presence can cause FPS instability. Public usage reporting keeps saved preferences; new configurations start enabled with a startup notice and an off setting.\n\nOptional camera companion: [ChudCast](https://github.com/ASTRA228b/ChudCast/releases).\n\n**React if you used this!**",
+          "sha256": "d0281c5728f6006094a9e032a42fd86a659361b69a7caf9b734cf5c9d66133d7",
+          "gameVersions": [],
+          "upstreamTag": "v0.1.7-beta.6",
+          "dependencies": [
+            {
+              "range": ">=5.4.23",
+              "id": "bepinex.bepinex5"
+            }
+          ],
+          "url": "https://github.com/ASTRA228b/ChudOS/releases/download/v0.1.7-beta.6/ChudOS.dll",
+          "status": "official",
+          "id": "464162710",
+          "upstreamDownloads": 1,
+          "channel": "beta",
+          "publishedAt": "2026-12-01T01:36:36Z"
+        },
+        {
+          "size": 2692608,
+          "version": "0.1.7-beta.5",
+          "changelog": "**0.1.7 Beta.5 \u2014 this is still a beta, not the final 0.1.7 release.**\n\n- Updated PC menu clicking to target active buttons directly.\n- Shared desktop-camera lookup and cursor handling.\n- Pointer priority with ChudPad/ChudCast to prevent clicks reaching menus underneath.\n- Support for clicking ChudOS through ChudCast's side-by-side Menu View.\n- PC Button Click no longer queries built-in-only stereo settings under URP.\n\nOpen ChudOS with `H`, ChudPad with `O`, then choose **Menu View** in ChudCast. Existing mods remain available.\n\nReplace your old **ChudOS.dll**, keep one copy in `BepInEx/plugins`, and fully restart Gorilla Tag. Usage reporting keeps your saved preference; new public configurations start enabled with a startup notice and an off setting.\n\nCompanions: [ChudCast Final](https://github.com/ASTRA228b/ChudCast/releases/tag/v0.0.1) / [ChudPad Beta.3](https://github.com/ASTRA228b/ChudPad/releases/tag/v0.0.1-beta.3).\n\nRelease build passed with 0 warnings/errors. Live input, VR behavior and companion rendering still need in-game testing. Send any problems you find.",
+          "sha256": "970d75ea98176fec07bdd1c375e9c1ed4b16881ab170fe6e5a789fb0f82d4e8c",
+          "gameVersions": [],
+          "upstreamTag": "v0.1.7-beta.5",
+          "dependencies": [
+            {
+              "range": ">=5.4.23",
+              "id": "bepinex.bepinex5"
+            }
+          ],
+          "url": "https://github.com/ASTRA228b/ChudOS/releases/download/v0.1.7-beta.5/ChudOS.dll",
+          "status": "official",
+          "id": "462779111",
+          "upstreamDownloads": 32,
+          "channel": "beta",
+          "publishedAt": "2026-11-30T00:28:44Z"
+        },
+        {
+          "size": 2689536,
+          "version": "0.1.7-beta.4",
+          "changelog": "# ChudOS V0.1.7 Beta.4\r\n\r\n**This is a BETA, even though GitHub shows it as Latest. Things can be buggy or unfinished. The full 0.1.7 release is still being worked on.**\r\n\r\nDownload **ChudOS.dll**, close Gorilla Tag, and replace your existing ChudOS DLL in BepInEx/plugins. Keep only one installed copy.\r\n\r\n## Tag settings\r\n\r\nFor extended-reach tag behavior, select:\r\n- **Modded Tag Guard: OFF**\r\n- **Tag Method: Extended Reach**\r\n\r\nWith the guard enabled, tag tools require a private MODDED room. Extended Reach changes the tag method; room/game-mode requirements, tag eligibility, host limitations and server validation still apply. These settings do not guarantee every tag tool will work in every room. Use tag tools in agreed private sessions and take responsibility for your settings.\r\n\r\n## Changes since 0.1.6 Beta\r\n\r\n- Performance Mode and improvements to menu updates, cached window callbacks, visual updates and Discord activity handling.\r\n- Categorized Settings with navigation back to Settings, plus palm alignment on startup for this beta.\r\n- Main Leaderboard with player pages, player details and report controls; Report Gun and configurable experimental report-zone behavior.\r\n- Revised tag tools, selectable tag methods and the optional Modded Tag Guard.\r\n- Movement additions including Gorilla Legs, movement practice tools and route helpers.\r\n- Expanded tools across Movement, Player, Rig, Room, Safety, Visuals, Fun, OP, Macros, Soundboard, Holdables, Spammers, Main, Settings and Detected. Weather was left unchanged.\r\n- The current catalog has **765 registered buttons**, including mods, actions and settings. Beta.4 adds 153 buttons/features over the earlier 0.1.7 development catalog; that number is not 765 separate mods.\r\n- Holdable categories, favorites, 33 built-in models and 15 embedded country flags, including pride/country/other flag groups.\r\n- Optional networked holdables for other compatible ChudOS users. Disabled by default; custom assets must also be loaded locally on the receiving client. No asset downloads are transmitted.\r\n- Optional shared menu/ghost-hand visuals for compatible clients.\r\n- Builder/native gadget tools, local practice games, player/rig study tools, macro tools, sound tools and experimental room utilities. Some require the relevant mode or host permissions.\r\n- Independent throwable-spam request budget and report-zone anchor fixes.\r\n- Jarvis headset/local-command recognition improvements. **GPT Jarvis has been temporarily removed** because its retired service is unavailable. Voice Assistant and all 14 ChudGPT model choices remain.\r\n- Fixed the corrupted character in the Experimental Room Guard warning.\r\n\r\n## Coming in the final 0.1.7 release\r\n\r\nThe focus is testing and fixing issues reported during this beta: tag tools, throwable tools, microphone recognition, report-zone detection across maps, shared visuals/holdables, and performance. More polish and compatibility fixes are planned; these are targets, not a promise that every feature already works.\r\n\r\nMenu Servers remains a separate planning item, not a working feature in this release. It is not a ban bypass and must honor official authentication/moderation decisions.\r\n\r\n## Known limits and validation\r\n\r\n- Experimental network features can be buggy. Discord Rich Presence can cause FPS instability; turn it off if you notice stuttering.\r\n- Shared features require compatible clients and their respective settings to be enabled.\r\n- Release build: **0 warnings, 0 errors**.\r\n- Automated checks do not replace live Unity, VR, microphone, map or two-client testing. No guarantee of perfect FPS, working tags in every lobby, or account protection.\r\n\r\nFull development notes and the addition inventory are in MENUNOTES.md and Docs/Beta4Additions.json in the source repository.\r\n",
+          "sha256": "501b5e71328b21d473c9d577e6c2cc892d8e789c404fb7612674a26602589f31",
+          "gameVersions": [],
+          "upstreamTag": "v0.1.7-beta.4",
+          "dependencies": [
+            {
+              "range": ">=5.4.23",
+              "id": "bepinex.bepinex5"
+            }
+          ],
+          "url": "https://github.com/ASTRA228b/ChudOS/releases/download/v0.1.7-beta.4/ChudOS.dll",
+          "status": "official",
+          "id": "461762632",
+          "upstreamDownloads": 68,
+          "channel": "beta",
+          "publishedAt": "2026-11-28T18:19:25Z"
+        },
+        {
+          "size": 2270208,
+          "version": "0.1.6-beta.1",
+          "changelog": "ChudOS is a Gorilla Tag mod menu made by Astra. This public beta was built against Gorilla Tag build 26421070. If you run into a bug, report the mod or setting you used and what happened.\n\nDownload **ChudOS.dll**, replace your existing copy in `BepInEx/plugins`, and restart Gorilla Tag.\n\nUsage reporting starts enabled when there is no saved preference. A startup notice explains what is sent and where to disable it. It sends random reporting IDs and the menu version. Turn it off in **Settings > Disable Usage Reporting**. Saved opt-outs carry over. Aggregate stats are available through ChudGPT's `/chudos stats` command.",
+          "sha256": "2acbea05974f757abc4efac971f408c369fb87803360d61d16f7fe39b3602b6a",
+          "gameVersions": [],
+          "upstreamTag": "v0.1.6-beta.1",
+          "dependencies": [
+            {
+              "range": ">=5.4.23",
+              "id": "bepinex.bepinex5"
+            }
+          ],
+          "url": "https://github.com/ASTRA228b/ChudOS/releases/download/v0.1.6-beta.1/ChudOS.dll",
+          "status": "official",
+          "id": "438503953",
+          "upstreamDownloads": 53,
+          "channel": "beta",
+          "publishedAt": "2026-11-08T20:32:47Z"
+        },
+        {
+          "size": 2259456,
+          "version": "0.1.5",
+          "changelog": "## Startup fix \u2014 same version\n\nThe updated **ChudOS.dll** includes its Discord transport. This fixes the missing DiscordRPC dependency that could prevent ChudOS and Unity input from initializing. Replace the DLL and **fully restart Gorilla Tag**.\n\n**Discord Rich Presence can cause FPS instability. Turn it off if you notice stuttering or FPS drops.**\n\n# ChudOS V0.1.5 Final\r\n\r\nChudOS is a customizable **Gorilla Tag mod menu for Windows PCVR**, made by **Astra**. V0.1.5 Final includes **597 menu buttons** across mods, actions, selectors, and settings.\r\n\r\n## What's included\r\n\r\n- **Custom JSON themes:** import and share themes, choose RGB/hex colors, preview changes, customize pressed colors and gradients, save themes, and restore them through Save Menu State.\r\n- **Discord Rich Presence:** ChudOS activity details, the ChudGPT logo, elapsed time, lobby player count, and Download/Source buttons. It notifies you and turns off when Discord is unavailable or the connection fails. Private room codes are omitted.\r\n- **ChudGPT branding:** the same logo appears in the README and beside the version on the back of the VR menu.\r\n- **Jarvis:** local voice commands, GPT Jarvis, and ChudGPT Jarvis with 14 model choices, spoken replies, selectable wake words, and a typed GUI. Say the wake word, wait for the tone, then speak. Voice Assistant uses local command recognition automatically; AI conversation can use Windows dictation or typed input.\r\n- **Themes and fonts:** gradient presets, gradient controls, independent custom pressed colors, menu/board/GUI fonts, and palette-aware GUI styles. Includes the gradient rendering correction and synchronized custom gradient controls.\r\n- **Soundboard:** local/microphone playback, audio downloads, music controls, F9/controller sound bindings, and desktop media previous/play-pause/next controls. F9 remains usable if controller input fails.\r\n- **Player visuals:** Voice Level Bars display received speaker amplitude and refresh player entries across room changes.\r\n- **Main utilities:** Open Game Folder and Restart Game. The restart helper waits for the running game to close before relaunching through Steam.\r\n- **Window controls:** all GUI windows use unrestricted dragging, including holdables, soundboard, macros, and the theme editor.\r\n- **Holdables:** twelve premade choices, including Wooden Cross, Bisexual Flag, Gay Pride Flag, and Trans Flag. No bundle import is required for these models. Equipping from Holdable Browser removes the floating preview.\r\n- **The 0.1.5 expansion:** movement helpers, rig poses, player/visual panels, local practice toys, Spammers and OP categories, room notebook tools, macro editing/comparison, and the reversible Optimize Game graphics preset.\r\n\r\nThe full categorized button list and controls are in MENUNOTES.md.\r\n\r\n**Count breakdown:** 284 toggle buttons outside Settings, 78 actions, 11 selectors, and 224 Settings entries. The 597 total is not 597 separate gameplay mods.\r\n\r\n## Install\n\n1. Download **ChudOS.dll** from this release.\n2. Replace your old ChudOS DLL in Gorilla Tag/BepInEx/plugins and remove duplicate ChudOS copies from subfolders.\n3. Fully restart Gorilla Tag.\n\nDiscord is bundled into the updated DLL. No separate Discord runtime download is required.\n\n**VR:** left controller secondary button (Y on Quest-style controllers). **Desktop:** H, then use the mouse.\n\n[Source for the updated build](https://github.com/ASTRA228b/ChudOS/commit/5afe8f7d6fad2679a286d70e0492f3cd23d0e2af). The existing v0.1.5 tag and version are unchanged.\n\n## Compatibility and testing\r\n\r\nThe Release build passed with 0 errors and 8 existing unresolved-reference warnings. Isolated checks cover compiled buttons, JSON themes, gradient controls, speech lifecycle, holdables, Discord payloads and missing-artwork handling, sound bindings, voice-bar cleanup, and restart-script generation. Live VR placement, microphone behavior, Discord rendering, and actual restart execution still need in-game verification. External services, native item availability, ownership, and game-mode compatibility can affect individual features. Please report bugs with the button name and relevant log message.\r\n\n\nThe corrected DLL passed an isolated type/attribute/field scan without companion Discord assemblies; the previously published DLL reproduced the missing-dependency failure in that check. Restart and verify in-game behavior after installation.\n",
+          "sha256": "f64b01cd4d9f1d11bf13801c479afb50726208af56884020f486ad1c07894782",
+          "gameVersions": [],
+          "upstreamTag": "v0.1.5",
+          "dependencies": [
+            {
+              "range": ">=5.4.23",
+              "id": "bepinex.bepinex5"
+            }
+          ],
+          "url": "https://github.com/ASTRA228b/ChudOS/releases/download/v0.1.5/ChudOS.dll",
+          "status": "official",
+          "id": "431009205",
+          "upstreamDownloads": 144,
+          "channel": "stable",
+          "publishedAt": "2026-11-02T02:25:11Z"
+        },
+        {
+          "size": 1686016,
+          "version": "0.1.5-beta.1",
+          "changelog": "# ChudOS V0.1.5 Beta\r\n\r\nChudOS is a customizable Gorilla Tag mod menu for Windows PCVR, made by Astra.\r\n\r\n**This is a BETA. Things are buggy or can be buggy, and some features may not work as intended. The full release is coming soon. Please report issues you find.**\r\n\r\n## What's new\r\n\r\n- **Jarvis beta:** spoken replies, wake words, local menu commands, GPT Jarvis, and ChudGPT Jarvis with 14 model choices. Enable mods, open categories, change supported settings, and control music using supported commands. Automatic speech input uses local keyword recognition for Voice Assistant; Local Commands can also be selected with AI providers. AI conversation uses Windows dictation or typed input. Voice recognition and external services may be unreliable.\r\n- **Appearance:** gradient themes, animation controls, separate pressed colors, and menu/board/GUI font settings. Includes a rendering fix for disappearing labels and navigation when gradients are enabled.\r\n- **Movement and rig tools:** new traversal helpers, climbing and flight tools, pose effects, and shared tuning settings.\r\n- **Visuals and player tools:** Minimap, World Mirror, Fullbright, trackers, camera tools, inspection panels, and local indicators.\r\n- **Optimize Game:** a reversible low-quality graphics preset under Visuals. This does not guarantee a specific FPS or idle time.\r\n- **Fun and practice:** physics toys, RC Drone, Boomerang, Yo-Yo, bowling, darts, rhythm tools, and other local activities.\r\n- **Spammers category:** Snowball Spam and Water Balloon Spam, plus local projectile and particle emitters. Native items still depend on game assets, ownership, and room support; local effects are not broadcast to other players.\r\n- **Holdables:** twelve built-in models, including Wooden Cross, Bisexual Flag, Gay Pride Flag (rainbow), and Trans Flag. No bundle download is required for these models. Equip them through Premade Holdable or Holdable Browser. Equipping through the browser removes the floating preview. Optional custom bundle imports remain available.\r\n- **Room and macro tools:** favorite rooms, room history, clipboard room joins, trimmed macro copies, route comparisons, and practice feedback.\r\n- **OP and holdable tools:** mode-dependent native controls and owned-item tools, with existing ownership/readiness requirements.\r\n\r\n**585 total menu buttons:** 281 toggles outside Settings, 73 actions, 11 selectors, and 220 Settings entries. This is a button count, not 585 separate gameplay mods.\r\n\r\n## Install and open\r\n\r\n1. Download ChudOS.dll and replace your previous ChudOS DLL in Gorilla Tag/BepInEx/plugins. Remove duplicate copies.\r\n2. Restart Gorilla Tag.\r\n3. **VR:** press the left controller secondary button (Y on Quest-style controllers).\r\n4. **Desktop:** press H, then use the mouse.\r\n\r\nREADME.md explains the menu. MENUNOTES.md includes the full categorized button list and detailed controls. The source ZIP contains the source for this exact beta.\r\n\r\n## Testing status\r\n\r\nThe Release build passed with 0 errors and 8 existing missing-reference warnings. Automated command, recognition lifecycle, appearance restoration, compiled-button, holdable, and cleanup checks passed. This does not establish that every feature works in-game. Microphone capture, VR rendering, map compatibility, and server-dependent behavior still need testing.\r\n",
+          "sha256": "c344f3765363b5dfef02f825695dcbf97cf5514bd2308a587451dfeb0956f31a",
+          "gameVersions": [],
+          "upstreamTag": "v0.1.5-beta.1",
+          "dependencies": [
+            {
+              "range": ">=5.4.23",
+              "id": "bepinex.bepinex5"
+            }
+          ],
+          "url": "https://github.com/ASTRA228b/ChudOS/releases/download/v0.1.5-beta.1/ChudOS.dll",
+          "status": "official",
+          "id": "430816308",
+          "upstreamDownloads": 6,
+          "channel": "beta",
+          "publishedAt": "2026-11-01T19:48:31Z"
+        },
+        {
+          "size": 1431040,
+          "version": "0.1.4",
+          "changelog": "# ChudOS v0.1.4\n\nChudOS is a customizable Gorilla Tag mod menu for Windows PCVR, made by Astra. This update includes **409 menu buttons** across mods, settings, and actions.\n\n## Installation and controls\n\nDownload **ChudOS.dll**, replace your previous copy in `Gorilla Tag/BepInEx/plugins`, and remove duplicate ChudOS DLLs. Restart the game after installing.\n\n- **VR:** press **Y** on the left controller (left secondary button), then use the right-hand pointer.\n- **Desktop:** press **H**, then click menu buttons with your mouse.\n- Use **Save Menu State** in Settings to keep your preferences.\n- Input hints such as (A), (X), (LT), (RT), (LG), and (RG) identify face buttons, triggers, and grips. (LJ)/(RJ) identify joystick clicks.\n\n## New in 0.1.4\r\n\r\n- **Movement ports, Part 1:** Portal Gun (grip/trigger aims and places; A switches portals; desktop RMB/LMB/Q), personal C4 (RG places, A detonates; desktop G/Space), Solid Water, Solid Players, PC Walking, Hoverboards Everywhere, Slippery Hands, and Disable Planet Zones. Adds nine associated settings. Portal Gun uses surface-fit and exit-clearance checks, preserves transformed velocity, and shares GunLib ownership. Hoverboard-area and slip hooks are scoped to the local player while enabled and removed on disable. Original water trigger layers stay intact; Solid Water uses a local support collider at supported water surfaces. PC Walking uses WASD, Space jump, Shift sprint, Ctrl slow movement, and RMB look; it does not implement physical crouching. These additions still require live game testing.\r\n- **Wall Walk:** keeps the original forward-force behavior, original strength/input settings, and saved button name.\r\n- **Wall Walk V2:** a separate Movement toggle that attaches toward the contacted surface normal while holding the selected inputs. Has its own strength and input settings. Compensation for gravity only runs during valid contact; releasing leaves the original gravity setting intact. The two Wall Walk toggles turn each other off.\r\n- **Reauthenticate:** Room button that retries native Mothership login once per request. Duplicate requests are blocked while pending, success/failure callbacks are detached afterward, and a long wait is reported without automatically retrying. No authentication payloads are shown.\r\n- **Keyboard:** English QWERTY, Portuguese with accents/\u00c7, Spanish with accents/\u00d1, French AZERTY, German QWERTZ, and Italian layouts. Classic, Side Panel, Compact, or Wide style; Theme/Accent/Text Only keys; adjustable spacing, number row, placement, and size. Keyboard language is independent of menu language. Desktop text events accept accents and punctuation, and the combined menu/keyboard fits the camera view.\r\n- **Custom movement:** Momentum Bank (X stores speed, A releases toward the right hand), Surface Skate (RG), Air Paddle (LG+RG), Gravity Compass (X), and automatic Landing Brake, with individual settings.\r\n- **Traversal:** Advanced Checkpoints (X places, A returns, B deletes, RG moves a nearby point), Climby Hands (either grip), Auto Climb (both grips), and Bunny Hop (hold A). Movement controllers disable conflicting controllers rather than fighting over velocity.\r\n- **Practice:** Echo Race uses the selected saved macro as a local visual opponent (A starts/cancels). Gate Runner supports up to 32 local rings (X places, A starts/cancels, B clears). Beat Targets uses soundboard amplitude onsets for a local hand-target minigame. These tools do not send target or course objects to other players.\r\n- **Visuals:** personal Momentum Ribbon, Contact Sparks, Landing Pulse, and desktop-camera smoothing. Camera smoothing skips stereo cameras and restores the native camera pose after rendering. Effects use cached objects and size/intensity/quality/color settings.\r\n- **Rig:** Pose Sequencer (X captures, A plays/stops, B clears) stores up to 12 session poses and uses the existing rig ownership/restoration system.\r\n- **Soundboard:** Beat Halo adds a music-reactive ring around the music icon, with an Audio Orbs style. Analysis is shared between enabled audio features; playback and microphone mixing are unchanged.\r\n- **Profiles:** four named slots under ChudOS/Profiles, with save, preview, load, and reset controls. Mod restoration starts off; room actions and Detected mods are excluded. Invalid settings are rejected before applying a profile.\r\n- **Controller labels:** new input-driven buttons display A/B/X/Y, LT/RT, and LG/RG hints without changing their saved button names. Air Brake now displays LG+RG and still slows momentum while both grips are held.\r\n- **Ghost Hand Guides:** default-on Settings toggle. Two local player-colored controller markers appear while Ghost Monke or Invis Monke disables the rig. Markers have no active colliders, reuse their objects, and hide when normal tracking resumes.\r\n- **Tag tools:** use native infection/It state and eligibility checks. Tag All queues nearby eligible players with a timeout and skips invalid targets; it keeps the existing reach, room, per-target cooldown, and shared request limits. Tag Gun explains rejected selections with throttled notices. Submitted requests are not treated as confirmed server-side tags.\r\n- **Snowball Spam / Water Balloon Spam:** resolve native cosmetic/throwable IDs, request missing assets, validate material mappings, and allow the native growing-snowball release path. Hand velocity, ownership, existing held equipment, and configured intervals are respected. Availability still depends on the game's catalog and loading state.\r\n- **Preserved:** 0.1.1 notification behavior, Align To Palm, shared controller input helpers, EveryPatch.cs, and original platform construction.\r\n- Build validation uses isolated game stubs. Actual authentication responses, VR placement, wall contact and online projectile/tag behavior still need in-game testing.\r\n\r\n## Validation and notes\n\n- Release build: **0 warnings, 0 errors**; built directly to the MO plugins folder.\n- Isolated checks passed for keyboard layouts, authentication lifecycle, Wall Walk, tag queues, throwables, profiles, movement math, settings, and scoped patch cleanup.\n- VR placement, authentication outcomes, physics contact, and online behavior still need in-game testing. This release does not promise protection from bans.\n- See the attached **MENUNOTES.md** for the full categorized button list and detailed controls.\n\n**Made by Astra.**\n\n**Full changelog:** https://github.com/ASTRA228b/ChudOS/compare/v0.1.3...v0.1.4\n[Source for this release](https://github.com/ASTRA228b/ChudOS/tree/d72a8468512a9b71d736928e53cf35d39986f1aa)\n\n\n### Button feedback update\nButtons now initialize their renderer and idle material explicitly when built, and use a shared accent material for enabled toggles and the 0.25-second press flash. Stale renderer property overrides are cleared. Download ChudOS.dll again; the version remains 0.1.4. The build passed with zero errors and eight unresolved Fusion-related reference warnings; visual behavior still needs in-game verification.\n\n[Updated source](https://github.com/ASTRA228b/ChudOS/commit/b0effe97629331b31d9638b4c4a108af43573fab)\n",
+          "sha256": "178f0fac7feece493025627e48f6ba5c7ff789cb1a97350dc66f55ee883b5326",
+          "gameVersions": [],
+          "upstreamTag": "v0.1.4",
+          "dependencies": [
+            {
+              "range": ">=5.4.23",
+              "id": "bepinex.bepinex5"
+            }
+          ],
+          "url": "https://github.com/ASTRA228b/ChudOS/releases/download/v0.1.4/ChudOS.dll",
+          "status": "official",
+          "id": "429633796",
+          "upstreamDownloads": 11,
+          "channel": "stable",
+          "publishedAt": "2026-10-31T01:10:10Z"
+        }
+      ],
+      "name": "ChudOS",
+      "author": "ASTRA228b",
+      "compatibility": "Not independently tested against the current game update",
+      "slug": "chudos",
+      "id": "chudai.chudos",
+      "official": true,
+      "tags": [
+        "PCVR",
+        "BepInEx5"
+      ]
+    },
+    {
+      "description": "ChudPad \u2014 Gorilla Tag companion by Astra",
+      "icon": "/chudgpt-logo.png",
+      "repository": "https://github.com/ASTRA228b/ChudPad",
+      "summary": "ChudPad \u2014 Gorilla Tag companion by Astra",
+      "license": "GPL-3.0",
+      "category": "utilities",
+      "releases": [
+        {
+          "size": 638464,
+          "version": "0.0.2-beta.1",
+          "changelog": "## ChudPad 0.0.2 Beta.1\n\n**This is a beta and can still be buggy. Send any issues you find.**\n\n- Fixed the small desktop opening size: removed the fixed scale cap and fitted the pad and icon dock to the available screen area, including beside ChudOS. VR sizing is unchanged.\n- Added **Settings > Input > HTC Wand Mode**. The right face button opens ChudPad regardless of which hand holds the pad; ChudOS uses the left face button.\n- Wand Mode coordinates with updated ChudOS when enabled in either loaded companion. Each mod saves its own switch; turn both off for normal controls.\n- Added **VR Opening ON/OFF**, affecting ChudPad only. Desktop O remains available.\n- Added **Talk Input**: Auto, OppositeGrip or KeyboardOnly. Auto uses the opposite grip in Wand Mode to avoid the opening-button conflict; normal mode keeps the opposite primary button. V remains available for microphone push-to-talk/mute.\n- Mode/hand changes and controller connection events require a button release before opening.\n- Marker Notices, Presence and Diagnostics remain available under **Settings > More**. Settings save locally; cloud profile loading preserves these input preferences.\n\n**Desktop:** O. **Normal VR:** X for the left-hand pad or A for the right-hand pad. Touch menu buttons with the opposite-hand finger pointer.\n\nReplace ChudPad.dll in BepInEx/plugins, remove duplicate copies and restart Gorilla Tag. Requires BepInEx 5 and the PC game. Updated companion: [ChudOS 0.1.7 Beta.7](https://github.com/ASTRA228b/ChudOS/releases/tag/v0.1.7-beta.7), optional.\n\nPhysical HTC Wand input and the new desktop size still need in-game verification. Checker markers are unverified observations, not proof of installed mods or cheating. The room/map join-zone issue remains under investigation; if joining stops, send **Settings > More > Diagnostics > Check Join Zones**.\n\n**React if you used this!**",
+          "sha256": "bc8838e2a30e975129ea688f17671e05278811be61afb9aa895fdae5a68d7951",
+          "gameVersions": [],
+          "upstreamTag": "v0.0.2-beta.1",
+          "dependencies": [
+            {
+              "range": ">=5.4.23",
+              "id": "bepinex.bepinex5"
+            }
+          ],
+          "url": "https://github.com/ASTRA228b/ChudPad/releases/download/v0.0.2-beta.1/ChudPad.dll",
+          "status": "official",
+          "id": "464183740",
+          "upstreamDownloads": 2,
+          "channel": "beta",
+          "publishedAt": "2026-12-01T02:07:21Z"
+        },
+        {
+          "size": 635392,
+          "version": "0.0.1",
+          "changelog": "## ChudPad 0.0.1 Final\n\n**This is the final ChudPad release, but things can still be buggy. Send any issues you find. ChudOS remains in beta.**\n\n- ChudPad now opens with **X** for the left hand or **A** for the right hand, separate from ChudOS's Y button.\n- **O** still opens ChudPad on desktop. Touch VR buttons with the opposite-hand finger pointer.\n- Added support for a paired desktop layout: ChudOS on the left and ChudPad on the right, including the icon dock. This needs the matching ChudOS update; the existing public Beta.5 DLL does not include that new layout yet.\n- Align to Palm, per-hand saved position/rotation/size settings and world pinning remain.\n- Includes player/platform information, known-mod marker checking, room/audio/media tools, themes, optional cloud profiles and ChudCast controls.\n\nReplace ChudPad.dll in BepInEx/plugins, keep one installed copy and restart Gorilla Tag. Requires BepInEx 5 and the PC game. ChudOS and ChudCast are optional.\n\nPlacement and input changes still need in-game verification. Checker markers can be spoofed and do not prove installed mods or cheating. **The reported room/map join-zone issue remains under investigation.** If joining stops, send Settings > Diagnostics > Check Join Zones.\n\nOptional companions: [ChudOS Beta.5](https://github.com/ASTRA228b/ChudOS/releases/tag/v0.1.7-beta.5) / [ChudCast](https://github.com/ASTRA228b/ChudCast/releases).\n\n**React if you used this!**",
+          "sha256": "b5908afe58ca992333da45cfdb98d127b0c2d87ce22607137ae792a5351164d4",
+          "gameVersions": [],
+          "upstreamTag": "v0.0.1",
+          "dependencies": [
+            {
+              "range": ">=5.4.23",
+              "id": "bepinex.bepinex5"
+            }
+          ],
+          "url": "https://github.com/ASTRA228b/ChudPad/releases/download/v0.0.1/ChudPad.dll",
+          "status": "official",
+          "id": "463578092",
+          "upstreamDownloads": 4,
+          "channel": "stable",
+          "publishedAt": "2026-11-30T15:39:35Z"
+        },
+        {
+          "size": 634880,
+          "version": "0.0.1-beta.4",
+          "changelog": "## ChudPad 0.0.1 Beta.4\n\n- Moved the pad beside the palm, mirrored for each hand, with space for the icon dock.\n- Added **Settings > Position**: adjust side, height, distance, tilt, turn, roll and size.\n- Coarse/fine steps, recenter and reset for the selected hand.\n- Changes apply live and save automatically for each hand, ready for the next session.\n- Align to Palm and the touch-based finger pointer remain.\n\nReplace ChudPad.dll, keep one installed copy and restart your game. Open with `O` on PC, `Y` for the left-hand pad or `B` for the right-hand pad. Position controls also work from the desktop if the VR panel is out of reach.\n\nThis is a beta; the new headset placement still needs in-game testing. Build: 0 warnings/errors.\n\n**The room/map join-zone issue is still under investigation.** If joining stops, send the result from Settings > Diagnostics > Check Join Zones.\n\nCompanions: [ChudCast Final](https://github.com/ASTRA228b/ChudCast/releases/tag/v0.0.1) / [ChudOS Beta.5](https://github.com/ASTRA228b/ChudOS/releases/tag/v0.1.7-beta.5).\n\n**React if you used this!**",
+          "sha256": "f74f241acd3b109c8e6da1d00a2cc8bbfd68ea44b8ee3bc664a1f9eb3fec8d4e",
+          "gameVersions": [],
+          "upstreamTag": "v0.0.1-beta.4",
+          "dependencies": [
+            {
+              "range": ">=5.4.23",
+              "id": "bepinex.bepinex5"
+            }
+          ],
+          "url": "https://github.com/ASTRA228b/ChudPad/releases/download/v0.0.1-beta.4/ChudPad.dll",
+          "status": "official",
+          "id": "462815568",
+          "upstreamDownloads": 6,
+          "channel": "beta",
+          "publishedAt": "2026-11-30T01:36:04Z"
+        },
+        {
+          "size": 631296,
+          "version": "0.0.1-beta.3",
+          "changelog": "## ChudPad 0.0.1 Beta.3\n\n- Align to Palm opening, using ChudOS's alignment method. The pad follows your wrist after opening.\n- Opposite-hand finger pointer: touch buttons to press them. No trigger is needed for menu buttons.\n- Fixed VR panel height and touch debounce to prevent repeated presses. World pinning remains optional.\n- Player selection still works by clicking/pulling the trigger, without an always-running selection ray.\n- Finger/selection pointers are now collider-free meshes.\n- Added Settings > Diagnostics > Check Join Zones. This reads the game's join-zone/block state without changing it.\n\n**The reported room/map join-zone problem is not yet confirmed fixed.** This build removes pointer collider creation and idle ray checks, but no direct trigger-disable path was found in ChudPad. If joining still stops, send the Check Join Zones result. No game join restrictions are bypassed.\n\nOpen with `O` on PC, `Y` for the left-hand pad or `B` for the right-hand pad. Replace ChudPad.dll, keep one installed copy and restart Gorilla Tag.\n\nBuild: 0 warnings/errors. Finger alignment, contact and join behavior still need in-game testing.\n\nCompanions: [ChudCast Final](https://github.com/ASTRA228b/ChudCast/releases/tag/v0.0.1) / [ChudOS Beta.5](https://github.com/ASTRA228b/ChudOS/releases/tag/v0.1.7-beta.5).",
+          "sha256": "c587de5d742519c518d9480298dc609f8a1326e042cc2e300d077dc6368e683b",
+          "gameVersions": [],
+          "upstreamTag": "v0.0.1-beta.3",
+          "dependencies": [
+            {
+              "range": ">=5.4.23",
+              "id": "bepinex.bepinex5"
+            }
+          ],
+          "url": "https://github.com/ASTRA228b/ChudPad/releases/download/v0.0.1-beta.3/ChudPad.dll",
+          "status": "official",
+          "id": "462798888",
+          "upstreamDownloads": 3,
+          "channel": "beta",
+          "publishedAt": "2026-11-30T01:05:20Z"
+        },
+        {
+          "size": 627712,
+          "version": "0.0.1-beta.2",
+          "changelog": "ChudPad's public beta is here. **This build has not been tested in-game, so expect bugs.**\n\n- Compact panel, separate icon tabs, themes and simpler page text.\n- Point at a player and click/pull the trigger while the pad is open.\n- Known-mod database: 84 exact-property rules covering 72 mod names, with sources and evidence.\n- Platform checker with labeled game-reported/advertised values.\n- Live signed database updates, cloud settings profiles and ChudCast controls.\n- PC input/cursor coordination and support for ChudCast's side-by-side Menu View.\n\n**Controls:** `O` on PC, `Y` with the left-hand pad or `B` with the right-hand pad.\n\nPut **ChudPad.dll** in `BepInEx/plugins`, keep one copy and restart. Requires BepInEx 5. Cloud sign-in is optional; offline tools remain available.\n\nChecker markers are unverified and can be spoofed. They do not prove installed software or cheating, and hidden mods may not appear.\n\nCompanions: [ChudCast Final](https://github.com/ASTRA228b/ChudCast/releases/tag/v0.0.1) / [ChudOS Beta.5](https://github.com/ASTRA228b/ChudOS/releases/tag/v0.1.7-beta.5).\n\nIn-game behavior and separate-account permissions still need testing.",
+          "sha256": "7b767bf967953d952659cc23a1e76ee6ed5a0c5ae2d531a267ad30da9b5a0010",
+          "gameVersions": [],
+          "upstreamTag": "v0.0.1-beta.2",
+          "dependencies": [
+            {
+              "range": ">=5.4.23",
+              "id": "bepinex.bepinex5"
+            }
+          ],
+          "url": "https://github.com/ASTRA228b/ChudPad/releases/download/v0.0.1-beta.2/ChudPad.dll",
+          "status": "official",
+          "id": "462709686",
+          "upstreamDownloads": 4,
+          "channel": "beta",
+          "publishedAt": "2026-11-30T00:28:36Z"
+        }
+      ],
+      "name": "ChudPad",
+      "author": "ASTRA228b",
+      "compatibility": "Not independently tested against the current game update",
+      "slug": "chudpad",
+      "id": "chudai.chudpad",
+      "official": true,
+      "tags": [
+        "PCVR",
+        "BepInEx5"
+      ]
+    },
+    {
+      "description": "ChudCast \u2014 Gorilla Tag companion by Astra",
+      "icon": "/chudgpt-logo.png",
+      "repository": "https://github.com/ASTRA228b/ChudCast",
+      "summary": "ChudCast \u2014 Gorilla Tag companion by Astra",
+      "license": "GPL-3.0",
+      "category": "utilities",
+      "releases": [
+        {
+          "size": 565248,
+          "version": "0.0.2-beta.1",
+          "changelog": "## ChudCast 0.0.2 Beta.1\n\n- Added **Anti AFK** in Settings, enabled by default and saved locally.\n- Keeps the game's idle-kick switch disabled with the camera stopped or controls hidden.\n- Restores the previous switch value when turned off or ChudCast unloads.\n- Loading a cloud profile keeps your local Anti AFK preference.\n\nReplace your old ChudCast.dll with the one below, keep one installed copy and restart the game. Requires BepInEx 5 and the PC game. Controls: `-` opens controls; `+` starts/stops the camera.\n\nThis is a beta. Build: 0 warnings/errors. The new AFK behavior still needs in-game testing. Anti AFK does not prevent connection loss, server kicks or the game's application-pause disconnect.\n\nOptional companion: [ChudPad](https://github.com/ASTRA228b/ChudPad/releases/tag/v0.0.1-beta.4).\n\n**React if you used this!**",
+          "sha256": "643c62aaa90162a9fe120ed32d31c1f24397a925f2df551a6d871e69659ec704",
+          "gameVersions": [],
+          "upstreamTag": "v0.0.2-beta.1",
+          "dependencies": [
+            {
+              "range": ">=5.4.23",
+              "id": "bepinex.bepinex5"
+            }
+          ],
+          "url": "https://github.com/ASTRA228b/ChudCast/releases/download/v0.0.2-beta.1/ChudCast.dll",
+          "status": "official",
+          "id": "462841911",
+          "upstreamDownloads": 3,
+          "channel": "beta",
+          "publishedAt": "2026-11-30T02:21:48Z"
+        },
+        {
+          "size": 564224,
+          "version": "0.0.1",
+          "changelog": "ChudCast 0.0.1 final is out!\n\n- 9 camera modes, including free cam and the new **Menu View**.\n- Frame ChudOS and ChudPad side by side and click their menus through the preview.\n- Teams, countdowns, timers, scores and saved shots.\n- Themes, floating controls and fullscreen camera output.\n- Cloud profiles and casting sessions with viewer/director invites. Remote control starts off and needs host approval.\n- PC cursor/click coordination and the Matches tab layout fix.\n\n**Controls:** `-` opens controls, `+` starts/stops the camera. Open ChudOS with `H` and ChudPad with `O`, then select Menu View.\n\nInstall **ChudCast.dll** in `BepInEx/plugins`, keep one copy and restart the game. Requires BepInEx 5.\n\nCompanions: [ChudPad Beta.3](https://github.com/ASTRA228b/ChudPad/releases/tag/v0.0.1-beta.3) / [ChudOS Beta.5](https://github.com/ASTRA228b/ChudOS/releases/tag/v0.1.7-beta.5). Both are optional; updated builds are needed for menu click routing.\n\nBuild: 0 warnings/errors. The new in-game capture/input paths and separate-account permissions still need acceptance testing. Send any bugs you find.",
+          "sha256": "35cff273dc610396a4df2b4c6aea485a795377c853714736878bdeb4932e25e3",
+          "gameVersions": [],
+          "upstreamTag": "v0.0.1",
+          "dependencies": [
+            {
+              "range": ">=5.4.23",
+              "id": "bepinex.bepinex5"
+            }
+          ],
+          "url": "https://github.com/ASTRA228b/ChudCast/releases/download/v0.0.1/ChudCast.dll",
+          "status": "official",
+          "id": "462779014",
+          "upstreamDownloads": 7,
+          "channel": "stable",
+          "publishedAt": "2026-11-30T00:28:29Z"
+        },
+        {
+          "size": 530432,
+          "version": "0.0.1-beta.1",
+          "changelog": "First ChudCast beta is out! Things can be buggy, so send me any problems you find.\n\n- 8 camera modes, including free cam\n- Themes, floating controls and fullscreen camera output\n- Matches with teams, countdowns, timers and scores\n- Saved shots and optional ChudPad controls\n\n**Controls:** `-` opens the controls, `+` starts/stops the camera. Free cam uses WASD, Q/E and RMB to look. Shift makes it faster.\n\nPut **ChudCast.dll** in `BepInEx/plugins` and restart your game. Requires BepInEx 5.\n\n[ChudPad](https://github.com/ASTRA228b/ChudPad/releases) is optional. Its release is still a draft and hasn't been tested in-game yet.",
+          "sha256": "d88166ee763a3aeec24a76aebc2f2482f818f252e7b5b9eead8e66c744d78496",
+          "gameVersions": [],
+          "upstreamTag": "v0.0.1-beta.1",
+          "dependencies": [
+            {
+              "range": ">=5.4.23",
+              "id": "bepinex.bepinex5"
+            }
+          ],
+          "url": "https://github.com/ASTRA228b/ChudCast/releases/download/v0.0.1-beta.1/ChudCast.dll",
+          "status": "official",
+          "id": "462709809",
+          "upstreamDownloads": 2,
+          "channel": "beta",
+          "publishedAt": "2026-11-29T22:18:40Z"
+        }
+      ],
+      "name": "ChudCast",
+      "author": "ASTRA228b",
+      "compatibility": "Not independently tested against the current game update",
+      "slug": "chudcast",
+      "id": "chudai.chudcast",
+      "official": true,
+      "tags": [
+        "PCVR",
+        "BepInEx5"
+      ]
+    },
+    {
+      "description": "Unity / XNA game patcher and plugin framework",
+      "icon": "/chudgpt-logo.png",
+      "repository": "https://github.com/BepInEx/BepInEx",
+      "summary": "Unity / XNA game patcher and plugin framework",
+      "license": "LGPL-2.1",
+      "category": "developer-tools",
+      "releases": [
+        {
+          "size": 642076,
+          "version": "5.4.23.6",
+          "changelog": "This update mainly aims to improve compatibility with MacOS.\r\n\r\n## What's Changed\r\n* Change MacOS arch in build script from x64 to universal by @arrowmaster in https://github.com/BepInEx/BepInEx/pull/1268\r\n* v5: Fix HarmonyX version in README by @Zman350x in https://github.com/BepInEx/BepInEx/pull/1287\r\n* Make [Obsolete] text for GetConfigEntries more actionable by @ratijas in https://github.com/BepInEx/BepInEx/pull/1306\r\n* v5: Fix crash on macOS arm64: wrap XTermFix and ConsoleSetOutFix in Utility.TryDo by @brianmiller in https://github.com/BepInEx/BepInEx/pull/1288\r\n* v5: Don't kill the chainloader when Unity log callbacks are stripped by @ObjectInSpace in https://github.com/BepInEx/BepInEx/pull/1392\r\n* v5: Fix building from BepInEx:master GH workflows by @arrowmaster in https://github.com/BepInEx/BepInEx/pull/1398\r\n* v5: Fix plugin loading on native arm64 macOS by @cdobbyn in https://github.com/BepInEx/BepInEx/pull/1402\r\n* v5: Upgrade UnityDoorstop to version 4.6.0 by @arrowmaster in https://github.com/BepInEx/BepInEx/pull/1419\r\n\r\n## New Contributors\r\n* @Zman350x made their first contribution in https://github.com/BepInEx/BepInEx/pull/1287\r\n* @ratijas made their first contribution in https://github.com/BepInEx/BepInEx/pull/1306\r\n* @brianmiller made their first contribution in https://github.com/BepInEx/BepInEx/pull/1288\r\n* @cdobbyn made their first contribution in https://github.com/BepInEx/BepInEx/pull/1402\r\n\r\n**Full Changelog**: https://github.com/BepInEx/BepInEx/compare/v5.4.23.5...v5.4.23.6\r\n\r\n### \u26a0\ufe0f BepInEx 5 is in long term support (LTS) mode\r\nBepInEx 5.4 is the last version of BepInEx 5 with major updates. Any BepInEx 5 releases starting version 5.4 will be minor and only contain fixes along with package version updates. Our main development focus now shifts to implementing BepInEx 6.\r\n\r\nFor developers: BepInEx 5 source code is now maintained on [`v5-lts`](https://github.com/BepInEx/BepInEx/tree/v5-lts) branch. In turn `master` branch will start hosting BepInEx 6 source. All PRs regarding BepInEx 5 should be targeting that branch instead of `master`.",
+          "sha256": "6c57a714a892efb4e9e1fef63d608a3391f30ec984031c465404e4ee381a0755",
+          "gameVersions": [],
+          "upstreamTag": "v5.4.23.6",
+          "dependencies": [],
+          "url": "https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x64_5.4.23.6.zip",
+          "status": "official",
+          "id": "422404262",
+          "upstreamDownloads": 271246,
+          "channel": "stable",
+          "publishedAt": "2026-10-23T23:52:28Z"
+        },
+        {
+          "size": 639118,
+          "version": "5.4.23.5",
+          "changelog": "This release brings changes to shell run scripts, see [this](https://github.com/NeighTools/UnityDoorstop/releases/tag/v4.5.0) for more info. Check [the previous release notes](https://github.com/BepInEx/BepInEx/releases/edit/v5.4.23.2) for more information about Doorstop 4.x.\r\n\r\n## What's Changed\r\n* v5 - Fix for unity 2022.3.62f3 not having get_graphicsDeviceID by @xinitrcn1 in https://github.com/BepInEx/BepInEx/pull/1235\r\n* v5: Upgrade Doorstop to version 4.5.0 by @arrowmaster in https://github.com/BepInEx/BepInEx/pull/1259\r\n* v5: Fix log writer errors for Unity 6 by @Soggy-Pancake in https://github.com/BepInEx/BepInEx/pull/1264\r\n\r\n## New Contributors\r\n* @xinitrcn1 made their first contribution in https://github.com/BepInEx/BepInEx/pull/1235\r\n* @Soggy-Pancake made their first contribution in https://github.com/BepInEx/BepInEx/pull/1264\r\n\r\n**Full Changelog**: https://github.com/BepInEx/BepInEx/compare/v5.4.23.4...v5.4.23.5\r\n\r\n### \u26a0\ufe0f BepInEx 5 is in long term support (LTS) mode\r\nBepInEx 5.4 is the last version of BepInEx 5 with major updates. Any BepInEx 5 releases starting version 5.4 will be minor and only contain fixes along with package version updates. Our main development focus now shifts to implementing BepInEx 6.\r\n\r\nFor developers: BepInEx 5 source code is now maintained on [`v5-lts`](https://github.com/BepInEx/BepInEx/tree/v5-lts) branch. In turn `master` branch will start hosting BepInEx 6 source. All PRs regarding BepInEx 5 should be targeting that branch instead of `master`.",
+          "sha256": "82f9878551030f54657792c0740d9d51a09500eeae1fba21106b0c441e6732c4",
+          "gameVersions": [],
+          "upstreamTag": "v5.4.23.5",
+          "dependencies": [],
+          "url": "https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.5/BepInEx_win_x64_5.4.23.5.zip",
+          "status": "official",
+          "id": "284094293",
+          "upstreamDownloads": 2376585,
+          "channel": "stable",
+          "publishedAt": "2026-02-08T01:03:44Z"
+        },
+        {
+          "size": 638940,
+          "version": "5.4.23.4",
+          "changelog": "Check [the previous release notes](https://github.com/BepInEx/BepInEx/releases/edit/v5.4.23.2) for more information about Doorstop 4.x.\r\n\r\n## What's Changed\r\n* v5 - Upgrade Doorstop to version 4.4.1 by @arrowmaster in https://github.com/BepInEx/BepInEx/pull/1156\r\n* Fix incorrect instructions in BUILDING.md by @PhantomGamers in https://github.com/BepInEx/BepInEx/pull/1175\r\n\r\n## New Contributors\r\n* @arrowmaster made their first contribution in https://github.com/BepInEx/BepInEx/pull/1156\r\n* @PhantomGamers made their first contribution in https://github.com/BepInEx/BepInEx/pull/1175\r\n\r\n**Full Changelog**: https://github.com/BepInEx/BepInEx/compare/v5.4.23.3...v5.4.23.4\r\n\r\n### \u26a0\ufe0f BepInEx 5 is in long term support (LTS) mode\r\nBepInEx 5.4 is the last version of BepInEx 5 with major updates. Any BepInEx 5 releases starting version 5.4 will be minor and only contain fixes along with package version updates. Our main development focus now shifts to implementing BepInEx 6.\r\n\r\nFor developers: BepInEx 5 source code is now maintained on [`v5-lts`](https://github.com/BepInEx/BepInEx/tree/v5-lts) branch. In turn `master` branch will start hosting BepInEx 6 source. All PRs regarding BepInEx 5 should be targeting that branch instead of `master`.",
+          "sha256": "f881201b79da03e513bf97cdf39607ffa7f9e0d31a519b1aeeca8eb60f8309e7",
+          "gameVersions": [],
+          "upstreamTag": "v5.4.23.4",
+          "dependencies": [],
+          "url": "https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.4/BepInEx_win_x64_5.4.23.4.zip",
+          "status": "official",
+          "id": "249946391",
+          "upstreamDownloads": 1335748,
+          "channel": "stable",
+          "publishedAt": "2025-09-25T10:05:49Z"
+        }
+      ],
+      "name": "BepInEx",
+      "author": "BepInEx",
+      "compatibility": "Not independently tested against the current game update",
+      "slug": "bepinex",
+      "id": "bepinex.bepinex5",
+      "official": false,
+      "tags": [
+        "PCVR",
+        "BepInEx5"
+      ]
+    }
+  ]
+}

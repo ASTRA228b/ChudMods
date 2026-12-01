@@ -1,0 +1,8 @@
+bin/
+obj/
+artifacts/
+.local/
+*.user
+*.pfx
+.env*
+!.env.example

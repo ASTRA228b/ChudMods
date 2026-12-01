@@ -1,0 +1,1 @@
+<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><OutputType>Exe</OutputType><AssemblyName>chudmods</AssemblyName></PropertyGroup><ItemGroup><ProjectReference Include="../ChudMods.Core/ChudMods.Core.csproj"/><None Include="../../catalog/official.json" Link="catalog.json" CopyToOutputDirectory="PreserveNewest"/></ItemGroup></Project>
